@@ -1,0 +1,10 @@
+ScopeSigMgr:loadpffile /ext/student-home/ykim131_530sp26/ECE530_Proj/my530/netlists/s27_IVC.tr0 1 openonly
+# PF:1
+wm geometry .sigmgr._PF:1 290x358+1200+800
+pf:read PF:1 i(v0)
+# WF:1:1
+Graph addsignal WF:1:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+Mdi:ArrangeIcons
+wm geometry . 2400x1503+-1+26
+Mdi:FullSize

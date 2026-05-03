@@ -1,0 +1,58 @@
+****** PrimeSim HSPICE -- X-2025.06 linux64 (May 22 2025 9830940) ******
+Input File: s27_IVC_TG.sp
+lic:
+lic: FLEXlm: SDK_14.10
+lic: USER:   ykim131_530sp26      HOSTNAME: endeavour.ece.iit.edu
+lic: HOSTID: 2fd8b39e             PID:      997418
+lic: Using FLEXlm license file:
+lic: 27000@heinlein.ece.iit.edu
+lic: Checkout 1 hspice
+lic: License/Maintenance for hspice will expire on 18-apr-2026/2026.03
+lic: 1(in_use)/50(total) FLOATING license(s) on SERVER 27000@heinlein.ece.iit.edu
+lic:
+
+ init: begin read circuit files, cpu clock= 4.50E-02
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/ad
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/behave
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/bjt
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/burr_brn
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/comlinear
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/dio
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/fet
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/lin_tech
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/pci
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/signet
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/ti
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/tline
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/xilinx
+       option artist =     2.00
+       option ingold =     2.00
+       option parhier = local
+       option psf =     2.00
+       option hier_delim =     0.00
+       option post
+ init: end read circuit files, cpu clock= 4.90E-02 peak memory=     536 mb
+ init: begin check errors, cpu clock= 4.90E-02
+  **warning**  No DC path to ground from node        0:
+ init: end check errors, cpu clock= 5.85E-02 peak memory=     538 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 5.85E-02
+       establish matrix -- done, cpu clock= 5.95E-02 peak memory=     538 mb
+       re-order matrix -- done, cpu clock= 6.37E-02 peak memory=     538 mb
+ init: end setup matrix, cpu clock= 6.57E-02 peak memory=     538 mb
+ dcop: begin dcop, cpu clock= 6.65E-02
+ dcop: end dcop, cpu clock= 1.63E-01 peak memory=     538 mb tot_iter=     148
+ output: s27_IVC_TG.mt0
+ sweep: tran tran0    begin, stop_t=  3.20E-04 #sweeps=**** cpu clock= 1.65E-01
+ tran: time= 3.2711E-05 tot_iter=    1064 conv_iter=     309 cpu clock= 4.35E-01
+ tran: time= 6.4269E-05 tot_iter=    2115 conv_iter=     620 cpu clock= 6.66E-01
+ tran: time= 9.6142E-05 tot_iter=    3448 conv_iter=    1002 cpu clock= 1.01E+00
+ tran: time= 1.3000E-04 tot_iter=    4781 conv_iter=    1398 cpu clock= 1.35E+00
+ tran: time= 1.6000E-04 tot_iter=    7229 conv_iter=    2087 cpu clock= 1.92E+00
+ tran: time= 1.9212E-04 tot_iter=   12327 conv_iter=    3632 cpu clock= 3.21E+00
+ tran: time= 2.2427E-04 tot_iter=   15158 conv_iter=    4426 cpu clock= 3.85E+00
+ tran: time= 2.5638E-04 tot_iter=   18044 conv_iter=    5220 cpu clock= 4.51E+00
+ tran: time= 2.9000E-04 tot_iter=   20161 conv_iter=    5811 cpu clock= 5.02E+00
+ tran: time= 3.2000E-04 tot_iter=   22870 conv_iter=    6560 cpu clock= 5.68E+00
+ sweep: tran tran0    end, cpu clock= 5.68E+00 peak memory=     538 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

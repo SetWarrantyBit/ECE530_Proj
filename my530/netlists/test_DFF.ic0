@@ -1,0 +1,36 @@
+* "simulator" "PrimeSim HSPICE"
+* "version" "X-2025.06 linux64"
+* "format" "HSP"
+* "rundate" "13:53:59 04/16/2026 "
+* "netlist" "test_DFF.sp "
+* "runtitle" "** generated for: hspiced"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ clk = 0.000e+00       
++ d = 0.000e+00       
++ net11 = 2.759e-04       
++ net14 = 1.100e+00       
++ net15 = 1.100e+00       
++ net2 = 1.100e+00       
++ net21 = 1.100e+00       
++ net22 = 3.032e-04       
++ net26 = 1.100e+00       
++ net27 = 5.780e-01       
++ net6 = 1.100e+00       
++ net7 = 1.100e+00       
++ net8 = 7.856e-05       
++ q = 6.173e-01       
++ vdd! = 1.100e+00       
++ xi17.net1 = 8.637e-02       
++ xi16.net1 = 4.404e-01       
++ xi12.net1 = 7.947e-02       
++ xi11.net1 = 1.532e-04       
++ xi10.net1 = 2.882e-05       
++ xi9.net1 = 1.395e-04       
++ xi15.net1 = 7.963e-02       
++ xi14.net1 = 2.888e-05       
+***   END: Saved Operating Point ***                     

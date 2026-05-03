@@ -1,0 +1,20 @@
+$DATA1 SOURCE='PrimeSim HSPICE' VERSION='X-2025.06 linux64' PARAM_COUNT=0
+.TITLE '** generated for: hspiced'
+ leak_00000       leak_00001       leak_00010       leak_00011      
+ leak_00100       leak_00101       leak_00110       leak_00111      
+ leak_01000       leak_01001       leak_01010       leak_01011      
+ leak_01100       leak_01101       leak_01110       leak_01111      
+ leak_10000       leak_10001       leak_10010       leak_10011      
+ leak_10100       leak_10101       leak_10110       leak_10111      
+ leak_11000       leak_11001       leak_11010       leak_11011      
+ leak_11100       leak_11101       leak_11110       leak_11111      
+ temper           alter#          
+ -1.860e-04       -1.489e-04       -2.272e-04       -1.860e-04      
+ -2.272e-04       -1.860e-04       -2.756e-04       -2.272e-04      
+ -2.272e-04       -1.860e-04       -2.755e-04       -2.272e-04      
+ -2.755e-04       -2.272e-04       -3.340e-04       -2.755e-04      
+ -2.273e-04       -1.861e-04       -2.755e-04       -2.272e-04      
+ -2.755e-04       -2.272e-04       -3.339e-04       -2.755e-04      
+ -2.755e-04       -2.272e-04       -3.340e-04       -2.755e-04      
+ -3.340e-04       -2.755e-04       -4.040e-04       -3.339e-04      
+  2.500e+01       1               

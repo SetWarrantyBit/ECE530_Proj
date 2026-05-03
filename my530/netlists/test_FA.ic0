@@ -1,0 +1,42 @@
+* "simulator" "PrimeSim HSPICE"
+* "version" "X-2025.06 linux64"
+* "format" "HSP"
+* "rundate" "14:32:42 04/16/2026 "
+* "netlist" "test_FA.sp "
+* "runtitle" "** generated for: hspiced"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ a = 0.000e+00       
++ b = 0.000e+00       
++ cin = 0.000e+00       
++ cout = 6.533e-05       
++ net3 = 7.194e-05       
++ net4 = 3.033e-04       
++ net7 = 7.195e-05       
++ s = 2.627e-04       
++ vdd! = 1.100e+00       
++ xi2.net1 = 1.099e+00       
++ xi1.xi0.net3 = 1.100e+00       
++ xi1.xi0.net6 = 1.100e+00       
++ xi1.xi0.net9 = 1.100e+00       
++ xi1.xi1.net3 = 1.100e+00       
++ xi0.xi0.net3 = 1.100e+00       
++ xi0.xi0.net6 = 1.100e+00       
++ xi0.xi0.net9 = 1.100e+00       
++ xi0.xi1.net3 = 1.100e+00       
++ xi2.xi1.net4 = 1.100e+00       
++ xi1.xi0.xi3.net1 = 1.329e-04       
++ xi1.xi0.xi2.net1 = 1.020e+00       
++ xi1.xi0.xi1.net1 = 2.905e-05       
++ xi1.xi0.xi0.net1 = 7.970e-02       
++ xi1.xi1.xi0.net1 = 7.970e-02       
++ xi0.xi0.xi3.net1 = 1.532e-04       
++ xi0.xi0.xi2.net1 = 1.020e+00       
++ xi0.xi0.xi1.net1 = 2.882e-05       
++ xi0.xi0.xi0.net1 = 7.945e-02       
++ xi0.xi1.xi0.net1 = 7.945e-02       
+***   END: Saved Operating Point ***                     

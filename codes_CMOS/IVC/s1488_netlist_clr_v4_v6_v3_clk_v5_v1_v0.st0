@@ -1,0 +1,72 @@
+****** PrimeSim HSPICE -- X-2025.06 linux64 (May 22 2025 9830940) ******
+Input File: s1488_netlist_clr_v4_v6_v3_clk_v5_v1_v0.sp
+lic:
+lic: FLEXlm: SDK_14.10
+lic: USER:   ykim131_530sp26      HOSTNAME: endeavour.ece.iit.edu
+lic: HOSTID: 2fd8b39e             PID:      3135830
+lic: Using FLEXlm license file:
+lic: 27000@heinlein.ece.iit.edu
+lic: Checkout 1 hspice
+lic: License/Maintenance for hspice will expire on 18-apr-2028/2026.03
+lic: 1(in_use)/50(total) FLOATING license(s) on SERVER 27000@heinlein.ece.iit.edu
+lic:
+
+ init: begin read circuit files, cpu clock= 1.19E-01
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/ad
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/behave
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/bjt
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/burr_brn
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/comlinear
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/dio
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/fet
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/lin_tech
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/pci
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/signet
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/ti
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/tline
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/xilinx
+       option artist =     2.00
+       option ingold =     2.00
+       option parhier = local
+       option psf =     2.00
+       option hier_delim =     0.00
+       option post
+ init: end read circuit files, cpu clock= 1.58E-01 peak memory=     539 mb
+ init: begin check errors, cpu clock= 1.58E-01
+ init: end check errors, cpu clock= 3.75E-01 peak memory=     572 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 3.75E-01
+       establish matrix -- done, cpu clock= 3.96E-01 peak memory=     575 mb
+       re-order matrix -- done, cpu clock= 6.70E-01 peak memory=     621 mb
+ init: end setup matrix, cpu clock= 7.06E-01 peak memory=     621 mb
+ dcop: begin dcop, cpu clock= 7.28E-01
+ dcop: end dcop, cpu clock= 9.19E-01 peak memory=     621 mb tot_iter=      12
+ output: s1488_netlist_clr_v4_v6_v3_clk_v5_v1_v0.tr
+ sweep: tran tran0    begin, stop_t=  1.03E-02 #sweeps=**** cpu clock= 9.51E-01
+ tran: time= 3.6962E-05 tot_iter=      85 conv_iter=      38 cpu clock= 1.36E+00
+ tran: time= 6.6095E-05 tot_iter=     269 conv_iter=     115 cpu clock= 2.11E+00
+ tran: time= 1.0000E-04 tot_iter=     387 conv_iter=     165 cpu clock= 2.60E+00
+ tran: time= 1.3043E-04 tot_iter=     566 conv_iter=     239 cpu clock= 3.32E+00
+ tran: time= 1.6000E-04 tot_iter=     691 conv_iter=     291 cpu clock= 3.85E+00
+ tran: time= 1.9999E-04 tot_iter=     824 conv_iter=     347 cpu clock= 4.38E+00
+ tran: time= 2.2801E-04 tot_iter=    1007 conv_iter=     423 cpu clock= 5.12E+00
+ tran: time= 2.6000E-04 tot_iter=    1127 conv_iter=     473 cpu clock= 5.62E+00
+ tran: time= 2.9138E-04 tot_iter=    1306 conv_iter=     547 cpu clock= 6.35E+00
+ tran: time= 3.2000E-04 tot_iter=    1425 conv_iter=     595 cpu clock= 6.83E+00
+ sweep: tran tran0    end, cpu clock= 6.88E+00 peak memory=     621 mb
+ dcop: begin dcop, cpu clock= 6.88E+00
+ dcop: end dcop, cpu clock= 7.05E+00 peak memory=     622 mb tot_iter=      24
+ output: s1488_netlist_clr_v4_v6_v3_clk_v5_v1_v0.mt0
+ sweep: tran tran0    begin, stop_t=  3.20E-04 #sweeps=**** cpu clock= 7.08E+00
+ tran: time= 1.0257E-03 tot_iter=    4292 conv_iter=    1767 cpu clock= 2.46E+01
+ tran: time= 2.0508E-03 tot_iter=    8753 conv_iter=    3575 cpu clock= 4.29E+01
+ tran: time= 3.0787E-03 tot_iter=   13186 conv_iter=    5369 cpu clock= 6.14E+01
+ tran: time= 4.1000E-03 tot_iter=   17658 conv_iter=    7175 cpu clock= 7.98E+01
+ tran: time= 5.1281E-03 tot_iter=   22172 conv_iter=    9003 cpu clock= 9.84E+01
+ tran: time= 6.1528E-03 tot_iter=   26482 conv_iter=   10764 cpu clock= 1.16E+02
+ tran: time= 7.1754E-03 tot_iter=   30951 conv_iter=   12566 cpu clock= 1.35E+02
+ tran: time= 8.2000E-03 tot_iter=   35445 conv_iter=   14379 cpu clock= 1.53E+02
+ tran: time= 9.2311E-03 tot_iter=   39920 conv_iter=   16193 cpu clock= 1.72E+02
+ tran: time= 1.0250E-02 tot_iter=   44350 conv_iter=   17984 cpu clock= 1.90E+02
+ sweep: tran tran0    end, cpu clock= 1.90E+02 peak memory=     622 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

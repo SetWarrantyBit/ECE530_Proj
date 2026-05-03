@@ -1,0 +1,4 @@
+$DATA1 SOURCE='PrimeSim HSPICE' VERSION='X-2025.06 linux64' PARAM_COUNT=0
+.TITLE ''
+ leak_v4_clr_v6_clk_v5_v3_v0_v2 temper           alter#          
+ -2.086e-07        2.500e+01       1               

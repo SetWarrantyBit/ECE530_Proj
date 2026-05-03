@@ -1,0 +1,18 @@
+* "simulator" "PrimeSim HSPICE"
+* "version" "X-2025.06 linux64"
+* "format" "HSP"
+* "rundate" "14:04:11 04/16/2026 "
+* "netlist" "test_NAND.sp "
+* "runtitle" "** generated for: hspiced"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ net1 = 0.000e+00       
++ net2 = 1.100e+00       
++ net4 = 0.000e+00       
++ vdd! = 1.100e+00       
++ xi4.net1 = 7.945e-02       
+***   END: Saved Operating Point ***                     

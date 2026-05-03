@@ -1,0 +1,59 @@
+****** PrimeSim HSPICE -- X-2025.06 linux64 (May 22 2025 9830940) ******
+Input File: test_s27.sp
+lic:
+lic: FLEXlm: SDK_14.10
+lic: USER:   ykim131_530sp26      HOSTNAME: endeavour.ece.iit.edu
+lic: HOSTID: 2fd8b39e             PID:      3990826
+lic: Using FLEXlm license file:
+lic: 27000@heinlein.ece.iit.edu
+lic: Checkout 1 hspice
+lic: License/Maintenance for hspice will expire on 18-apr-2026/2026.03
+lic: 1(in_use)/50(total) FLOATING license(s) on SERVER 27000@heinlein.ece.iit.edu
+lic:
+
+ init: begin read circuit files, cpu clock= 4.20E-02
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/ad
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/behave
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/bjt
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/burr_brn
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/comlinear
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/dio
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/fet
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/lin_tech
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/pci
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/signet
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/ti
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/tline
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/xilinx
+       option artist =     2.00
+       option ingold =     2.00
+       option parhier = local
+       option psf =     2.00
+       option hier_delim =     0.00
+       option post
+ init: end read circuit files, cpu clock= 4.37E-02 peak memory=     536 mb
+ init: begin check errors, cpu clock= 4.37E-02
+ init: end check errors, cpu clock= 5.23E-02 peak memory=     537 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 5.23E-02
+       establish matrix -- done, cpu clock= 5.32E-02 peak memory=     538 mb
+       re-order matrix -- done, cpu clock= 5.61E-02 peak memory=     538 mb
+ init: end setup matrix, cpu clock= 5.77E-02 peak memory=     538 mb
+ dcop: begin dcop, cpu clock= 5.84E-02
+ dcop: begin pseudo transient
+ dcop: end pseudo transient
+ dcop: end dcop, cpu clock= 2.05E-01 peak memory=     538 mb tot_iter=     311
+ output: test_s27.tr
+ sweep: tran tran0    begin, stop_t=  4.00E-06 #sweeps=4001 cpu clock= 2.07E-01
+ tran: time= 4.0000E-07 tot_iter=    2228 conv_iter=     672 cpu clock= 7.57E-01
+ tran: time= 8.0000E-07 tot_iter=    4366 conv_iter=    1309 cpu clock= 1.28E+00
+ tran: time= 1.2000E-06 tot_iter=    6563 conv_iter=    1975 cpu clock= 1.82E+00
+ tran: time= 1.6005E-06 tot_iter=    8546 conv_iter=    2571 cpu clock= 2.28E+00
+ tran: time= 2.0005E-06 tot_iter=   10714 conv_iter=    3216 cpu clock= 2.78E+00
+ tran: time= 2.4005E-06 tot_iter=   12852 conv_iter=    3858 cpu clock= 3.28E+00
+ tran: time= 2.8005E-06 tot_iter=   15090 conv_iter=    4535 cpu clock= 3.80E+00
+ tran: time= 3.2005E-06 tot_iter=   17090 conv_iter=    5135 cpu clock= 4.27E+00
+ tran: time= 3.6005E-06 tot_iter=   19362 conv_iter=    5822 cpu clock= 4.80E+00
+ tran: time= 4.0000E-06 tot_iter=   21483 conv_iter=    6453 cpu clock= 5.33E+00
+ sweep: tran tran0    end, cpu clock= 5.33E+00 peak memory=     538 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

@@ -1,0 +1,24 @@
+* "simulator" "PrimeSim HSPICE"
+* "version" "X-2025.06 linux64"
+* "format" "HSP"
+* "rundate" "14:19:05 04/16/2026 "
+* "netlist" "test_XOR.sp "
+* "runtitle" "** generated for: hspiced"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ net1 = 0.000e+00       
++ net3 = 2.627e-04       
++ net4 = 0.000e+00       
++ vdd! = 1.100e+00       
++ xi7.net3 = 1.100e+00       
++ xi7.net6 = 1.100e+00       
++ xi7.net9 = 1.100e+00       
++ xi7.xi3.net1 = 1.329e-04       
++ xi7.xi2.net1 = 1.020e+00       
++ xi7.xi1.net1 = 2.882e-05       
++ xi7.xi0.net1 = 7.945e-02       
+***   END: Saved Operating Point ***                     

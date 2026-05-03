@@ -1,0 +1,24 @@
+* "simulator" "PrimeSim HSPICE"
+* "version" "X-2025.06 linux64"
+* "format" "HSP"
+* "rundate" "14:34:38 04/16/2026 "
+* "netlist" "test_MUX2.sp "
+* "runtitle" "** generated for: hspiced"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ d0 = 0.000e+00       
++ d1 = 0.000e+00       
++ net1 = 1.100e+00       
++ net3 = 1.100e+00       
++ net6 = 1.100e+00       
++ q = 2.627e-04       
++ s = 0.000e+00       
++ vdd! = 1.100e+00       
++ xi2.net1 = 1.329e-04       
++ xi1.net1 = 7.945e-02       
++ xi0.net1 = 2.882e-05       
+***   END: Saved Operating Point ***                     

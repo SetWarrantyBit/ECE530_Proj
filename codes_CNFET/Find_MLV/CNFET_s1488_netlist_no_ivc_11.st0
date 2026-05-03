@@ -1,0 +1,72 @@
+****** PrimeSim HSPICE -- X-2025.06 linux64 (May 22 2025 9830940) ******
+Input File: CNFET_s1488_netlist_no_ivc_11.sp
+lic:
+lic: FLEXlm: SDK_14.10
+lic: USER:   ykim131_530sp26      HOSTNAME: endeavour.ece.iit.edu
+lic: HOSTID: 2fd8b39e             PID:      796902
+lic: Using FLEXlm license file:
+lic: 27000@heinlein.ece.iit.edu
+lic: Checkout 10 hspice
+lic: License/Maintenance for hspice will expire on 18-apr-2028/2026.03
+lic: 10(in_use)/50(total) FLOATING license(s) on SERVER 27000@heinlein.ece.iit.edu
+lic:
+
+ init: begin read circuit files, cpu clock= 6.51E-02
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/ad
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/behave
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/bjt
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/burr_brn
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/comlinear
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/dio
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/fet
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/lin_tech
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/pci
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/signet
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/ti
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/tline
+       option search = /ext/apps/synopsys/hspice/X-2025.06/hspice/parts/xilinx
+       option artist =     2.00
+       option ingold =     2.00
+       option parhier = local
+       option psf =     2.00
+       option hier_delim =     0.00
+       option post
+       option parhier = local
+       option epsmin =    1.000E-99
+       option expmax =     37.0
+       option gmindc =    1.000E-12
+       option gmin =    1.000E-12
+       option reli =    1.000E-03
+       option abstol =    1.000E-08
+       option itl1 =    5.000E+03
+       option itl2 =    5.000E+03
+       option converge =     1.00
+       option method = gear
+       option probe
+       option itl4 =     100.
+ init: end read circuit files, cpu clock= 7.84E-02 peak memory=     540 mb
+ init: begin check errors, cpu clock= 7.84E-02
+ init: end check errors, cpu clock= 2.20E+02 peak memory=    4596 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 2.20E+02
+       establish matrix -- done, cpu clock= 2.21E+02 peak memory=    4630 mb
+       re-order matrix -- done, cpu clock= 2.23E+02 peak memory=    5079 mb
+ init: end setup matrix, cpu clock= 2.23E+02 peak memory=    5079 mb
+ dcop: begin dcop, cpu clock= 2.28E+02
+ dcop: begin pseudo transient
+ dcop: end pseudo transient
+ dcop: end dcop, cpu clock= 3.14E+02 peak memory=    5079 mb tot_iter=      61
+ output: CNFET_s1488_netlist_no_ivc_11.mt0
+ sweep: tran tran0    begin, stop_t=  3.22E-06 #sweeps= 323 cpu clock= 3.14E+02
+ tran: time= 3.2422E-07 tot_iter=    3797 conv_iter=     998 cpu clock= 3.27E+03
+ tran: time= 6.5507E-07 tot_iter=    5129 conv_iter=    1350 cpu clock= 4.27E+03
+ tran: time= 9.8542E-07 tot_iter=    7317 conv_iter=    1907 cpu clock= 5.91E+03
+ tran: time= 1.3100E-06 tot_iter=    8659 conv_iter=    2253 cpu clock= 6.91E+03
+ tran: time= 1.6150E-06 tot_iter=    9323 conv_iter=    2442 cpu clock= 7.40E+03
+ tran: time= 1.9326E-06 tot_iter=   11204 conv_iter=    2927 cpu clock= 8.84E+03
+ tran: time= 2.2766E-06 tot_iter=   12464 conv_iter=    3260 cpu clock= 9.80E+03
+ tran: time= 2.5831E-06 tot_iter=   14791 conv_iter=    3858 cpu clock= 1.16E+04
+ tran: time= 2.9030E-06 tot_iter=   18455 conv_iter=    4787 cpu clock= 1.45E+04
+ tran: time= 3.2200E-06 tot_iter=   24509 conv_iter=    6311 cpu clock= 1.92E+04
+ sweep: tran tran0    end, cpu clock= 1.92E+04 peak memory=    5079 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)
