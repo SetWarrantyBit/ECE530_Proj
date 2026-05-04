@@ -1,8 +1,5 @@
 
 * s1488 ISCAS89 benchmark SPICE netlist
-* Requires cell library: NOT, NAND2, NOR2, AND2, OR2
-* Multi-input gates decomposed into 2-input trees
-*
 
 ** Generated for: hspiceD
 ** Design library name: my530
@@ -10,7 +7,6 @@
 ** Design view name: schematic
 .GLOBAL vdd!
 
-** Simulate for 4 microseconds to give the 1600ns period time to complete a few cycles
 .TRAN 10e-9 320e-6 START=0.0
 
 .TEMP 25
@@ -23,10 +19,6 @@
 +    POST
 .INCLUDE "/ext/apps/FreePDK45/ncsu_basekit/models/hspice/hspice_nom.include"
 
-* ============================================================
-* Multi-input gate decompositions from 2-input primitives
-* Assumes AND2 and OR2 subcircuits are defined in cell library
-* ============================================================
 
 ** Library name: my530
 ** Cell name: NOR
@@ -130,11 +122,6 @@ X2 c d mid2 OR2
 X3 mid1 mid2 out OR2
 .ends OR4
 
-* ============================================================
-* s1488 ISCAS89 benchmark - SPICE netlist
-* Auto-generated from s1488.v
-* Uses custom cell library: NOT, AND2, OR2, AND3, AND4, OR3, OR4, DFF
-* ============================================================
 
 **.subckt s1488 CLK CLR v0 v1 v2 v3 v4 v5 v6 v13_D_6 v13_D_7 v13_D_8 v13_D_9 v13_D_10 v13_D_11 v13_D_12 v13_D_13 v13_D_14 v13_D_15 v13_D_16 v13_D_17 v13_D_18 v13_D_19 v13_D_20 v13_D_21 v13_D_22 v13_D_23 v13_D_24 vdd gnd
 
@@ -798,16 +785,11 @@ XOR2_168 IIII48 IIII49 Av13_D_12B OR2
 XOR2_169 IIII54 IIII55 C188D OR2
 XOR3_19 IIII27 IIII28 IIII29 Av13_D_13B OR3
 
-** ========================================
-** IVC MUX Network (on CLR, v6, v4)
-** ========================================
-
 ** IVC control signals
-** on=0, off=1 means circuit is idle, MUX passes vec (MLV)
 V_ivc_on ivc_on 0 DC=0
 XINV_ivc ivc_on ivc_off NOT
 
-** MLV values to park at (change these once MLV is known)
+** MLV values
 
 V_vec_clr vec_clr 0 DC=0
 V_vec_v6  vec_v6  0 DC=0
@@ -832,22 +814,13 @@ XMUX_v4 v4_live ivc_off ivc_on v4 vec_v4 MUX2
 ** MUX on v3
 XMUX_v3 v3_live ivc_off ivc_on v3 vec_v3 MUX2
 
-
-
-** ========================================
-** Testbench Stimulus (9-Bit Sweep, 512 States)
-** ========================================
 V_supply vdd! 0 DC=1.1
 
-** Initialize all 6 DFF outputs to prevent mathematical metastability short-circuits
 .IC V(v7)=0 V(v8)=0 V(v9)=0 V(v10)=0 V(v11)=0 V(v12)=0
 
-** Run past 10240us to ensure the final state finishes measuring
 .TRAN 100n 10250u START=0.0
 
 ** Syntax: PULSE (V1 V2 TD TR TF PW PER)
-** CLK changes exactly on the 20u boundaries.
-** All other inputs are offset by 0.01u (10ns) to prevent setup/hold violations.
 v_clk CLK      0 PULSE 0 1.1 20u    10p 10p 19.99u   40u
 v_clr CLR_live 0 PULSE 0 1.1 40u    10p 10p 39.99u   80u
 V_in6 v6_live  0 PULSE 0 1.1 80u    10p 10p 79.99u   160u
